@@ -209,7 +209,6 @@ fa:
     url:
       phpRedisAdmin: http://127.0.0.1:8182
       socketUrl: 127.0.0.1:8081
-      kkFileView: http://127.0.0.1:8012
     # onlyoffice在线编辑office文件支持
     onlyoffice:
       # ONLYOFFICE_SERVER，返回给前端获取api
